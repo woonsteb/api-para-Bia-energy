@@ -129,3 +129,7 @@ redondeo de decimales: los valores del consumo acumulado en active estan redonde
 Agrupacion en mysql: las consultas usan la funcion DATE_FORMAT para agrupar segun el periodo solicitado (dia, semana o mes) directamente desde la base de datos.
 
 Respuestas de error: si falta algun parametro o la conexion a la base de datos falla, la api devuelve una respuesta en json avisando que salio mal.
+
+Ejecutar prueba unitaria: 
+bash
+go test -v
